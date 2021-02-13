@@ -6,7 +6,7 @@ The Craft Manager App was developed as a means to learn React.
 
 NEED
 
-I am an avid cross-stitcher and have a large assortment of craft materials and numerous projects in progress.  I had tried to keep an inventory of materials using Excel spreadsheets. It did not work very well and I was considering making a database.  At the time I was beginning to learn React and it occurred to me that maybe I should build a craft organizer app. 
+I am an avid cross-stitcher and have a large assortment of craft materials and numerous projects in progress.  I had tried to keep an inventory of materials using Excel spreadsheets. It did not work very well and I was considering making a database.  I was also learning React and it occurred to me that maybe I should build a craft organizer app. 
 
 USER STORIES
 
