@@ -1,4 +1,5 @@
 Welcome to the Craft-Manager wiki!
+
 PURPOSE
 The Craft Manager App was developed to provide me a vehicle to learn React.  
 
