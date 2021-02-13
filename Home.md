@@ -1,9 +1,11 @@
 Welcome to the Craft-Manager wiki!
 
 PURPOSE
-The Craft Manager App was developed to provide me a vehicle to learn React.  
+
+The Craft Manager App was developed as a means to learn React.  
 
 NEED
+
 I am an avid cross-stitcher and have a large assortment of craft materials and numerous projects in progress.  I tried to organize my materials using Excel spreadsheets.  
 
 The user stories for the project were based on my needs as a stitcher:  
