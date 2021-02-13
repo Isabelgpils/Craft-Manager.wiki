@@ -6,7 +6,9 @@ The Craft Manager App was developed as a means to learn React.
 
 NEED
 
-I am an avid cross-stitcher and have a large assortment of craft materials and numerous projects in progress.  I tried to organize my materials using Excel spreadsheets.  
+I am an avid cross-stitcher and have a large assortment of craft materials and numerous projects in progress.  I had tried to keep an inventory of materials using Excel spreadsheets. It did not work very well and I was considering making a database.  The thought occurred to me that maybe I could build a project to keep track of my craft materials. 
+
+USER STORIES
 
 The user stories for the project were based on my needs as a stitcher:  
 * view material colors - this is important to be able to determine substitute materials
